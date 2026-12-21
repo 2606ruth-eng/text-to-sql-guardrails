@@ -1,0 +1,1 @@
+pytest>=8  # dev only; the library itself uses the standard library
